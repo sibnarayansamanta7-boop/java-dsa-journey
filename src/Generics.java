@@ -6,7 +6,7 @@ import java.util.ArrayList;
 //only these two thing use in generics
 
 public class Generics {
-    public static void main(String arg[]){
+    public static void main(String[] args){
         ArrayList<String> fruits = new ArrayList<>();
         fruits.add("Mango");
         fruits.add("Apple");
