@@ -23,5 +23,7 @@ class dog extends grandparent{
 }
 
 class cat extends grandparent{
-
+     void get(){
+         System.out.println("Cat is muawing");
+     }
 }
